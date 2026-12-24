@@ -1,0 +1,28 @@
+# Slimbus Studios website
+
+The source for slimbusstudios.com, built with [Jekyll](https://jekyllrb.com).
+
+## Run it locally
+
+```
+bundle install
+bundle exec jekyll serve
+```
+
+Then open http://localhost:4000.
+
+## Where things are
+
+| To change | Edit |
+| --- | --- |
+| Station Inc | `_games/station-inc.md` |
+| Home page | `index.html` |
+| Email, Discord and intro video links | `_config.yml` |
+| Colors and layout | `assets/css/style.css` |
+| Images | `assets/images` |
+
+Each game screenshot is saved twice: `name.webp` at 3840 x 2160 and `name-1920.webp` at 1920 x 1080.
+
+To add a blog post, create a file in `_posts` named `2027-01-15-title.md` with a `title` and `description` at the top.
+
+Pushing to `main` publishes the site through GitHub Pages.
