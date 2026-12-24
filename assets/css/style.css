@@ -162,7 +162,8 @@ a:focus-visible { outline: 3px solid #5a7fb0; outline-offset: 3px; }
 .teaser__scene { position: absolute; top: 0; right: 0; width: 72%; height: 100%; object-fit: cover; object-position: 50% 62%; }
 /* Many small steps, so the black melts into the picture with no visible edge. */
 .teaser::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(to top, rgb(8 7 6 / 1) 0%, rgb(8 7 6 / 0.972) 3%, rgb(8 7 6 / 0.896) 6%, rgb(8 7 6 / 0.784) 9%, rgb(8 7 6 / 0.648) 12%, rgb(8 7 6 / 0.5) 15%, rgb(8 7 6 / 0.352) 18%, rgb(8 7 6 / 0.216) 21%, rgb(8 7 6 / 0.104) 24%, rgb(8 7 6 / 0.028) 27%, rgb(8 7 6 / 0) 30%), linear-gradient(to right, rgb(8 7 6 / 1) 28%, rgb(8 7 6 / 0.972) 33%, rgb(8 7 6 / 0.896) 38%, rgb(8 7 6 / 0.784) 43%, rgb(8 7 6 / 0.648) 48%, rgb(8 7 6 / 0.5) 53%, rgb(8 7 6 / 0.352) 58%, rgb(8 7 6 / 0.216) 63%, rgb(8 7 6 / 0.104) 68%, rgb(8 7 6 / 0.028) 73%, rgb(8 7 6 / 0) 78%); }
-.teaser__text { position: relative; z-index: 4; padding: calc(116 * var(--u)) clamp(20px, 5vw, 72px) calc(44 * var(--u) + clamp(2px, 1vw - 8px, 10px)); font-family: var(--game-font); font-weight: 500; }
+/* The metal fades out further down at the top than it does at the bottom, so these differ to center the text on the black. */
+.teaser__text { position: relative; z-index: 4; padding: calc(95 * var(--u) + 5px) clamp(20px, 5vw, 72px) calc(65 * var(--u) + 5px); font-family: var(--game-font); font-weight: 500; }
 .teaser__text .wrap > * + * { margin-top: 14px; }
 .teaser__text .wrap > .teaser__links { margin-top: 22px; }
 .teaser__links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; }
