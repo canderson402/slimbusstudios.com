@@ -16,8 +16,7 @@ page_end: /assets/images/station-banner-bottom.webp
 facts:
   - { name: Status, value: In development }
   - { name: Genre, value: First-person incremental }
-  - { name: Developer, value: Slimbus Studios }
-  - { name: Platforms, value: To be announced }
+  - { name: Platforms, value: Steam and Epic }
   - { name: Release date, value: Coming soon }
 screenshots_note: All graphics are early work in progress.
 screenshots:
