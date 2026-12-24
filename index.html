@@ -1,0 +1,66 @@
+---
+layout: default
+own_header: true
+section: home
+---
+{% include site-header.html on_scroll=true %}
+<div class="hero">
+  {% include stars.html %}
+  <header data-main-menu><nav class="hero__nav" aria-label="Main">{% include nav-links.html %}</nav></header>
+  <section class="hero__body">
+    <div class="hero__logo">
+      <h1><img src="{{ '/assets/images/logo.svg' | relative_url }}" alt="Slimbus Studios" width="752" height="404"></h1>
+      {% include stars-logo.html %}
+    </div>
+    <p>We are a small game studio. Our first game is on the way.</p>
+    <div class="hero__buttons">
+      <a class="block-button block-button--dark" href="#games">See Station Inc</a>
+      <a class="block-button" href="{{ site.youtube_url }}">Play the intro</a>
+      {% include stars-buttons.html %}
+    </div>
+  </section>
+</div>
+<main>
+<div id="games">
+{% for game in site.games %}
+{% include border-top.html game=game %}
+<section class="game game--{{ game.theme }} teaser">
+  {% include screenshot.html image=game.image alt=game.image_alt class="teaser__scene" sizes="(max-width: 760px) 100vw, 68vw" %}
+  <div class="teaser__text">
+    <div class="wrap">
+      <h2 class="game__title"><a href="{{ game.url | relative_url }}">{% include game-title.html game=game %}</a></h2>
+      {% if game.status %}<p class="game__status">{{ game.status }}</p>{% endif %}
+      <p>{{ game.description | escape }}</p>
+      <div class="teaser__links">
+        {% include game-links.html game=game %}
+        <a class="teaser__more" href="{{ game.url | relative_url }}">See more of the game</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% include border-bottom.html game=game %}
+{% endfor %}
+</div>
+<section id="blog" class="section">
+  <div class="wrap two">
+    <div class="stack"><h2>Blog</h2><p class="lead dim">{% if site.posts.size > 0 %}Development updates and studio news.</p><a class="text-link" href="{{ '/blog/' | relative_url }}">View all posts</a>{% else %}Coming soon.</p>{% endif %}</div>
+    {% if site.posts.size > 0 %}<ul class="post-list post-list--open">{% for post in site.posts limit: 3 %}{% include post-row.html post=post summary=true %}{% endfor %}</ul>{% endif %}
+  </div>
+</section>
+{% include blocks.html height=18 class="break" %}
+<section class="section section--teal">
+  <div class="wrap two">
+    <div id="about" class="stack">
+      <h2>About</h2>
+      <p class="lead">Slimbus Studios is an independent game studio founded by Cody. Our first game, Station Inc (Working Title), is coming soon.</p>
+    </div>
+    <div id="contact" class="stack">
+      <h2>Contact</h2>
+      <dl class="contact">
+        <div><dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
+        <div><dt>Discord</dt><dd>{% if site.discord_url != '' %}<a href="{{ site.discord_url }}">Slimbus Studios server</a>{% else %}Link coming soon{% endif %}</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
