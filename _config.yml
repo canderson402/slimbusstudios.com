@@ -1,0 +1,33 @@
+title: Slimbus Studios
+tagline: Independent game studio
+description: Slimbus Studios is an independent game studio founded by Cody. Our first game, Station Inc (Working Title), is coming soon.
+url: "https://slimbusstudios.com"
+baseurl: ""
+lang: en
+timezone: America/Chicago
+author: Cody
+
+# Contact details
+email: canderson1192@gmail.com
+discord_url: https://discord.gg/zHDRCcp2CG
+youtube_url: https://www.youtube.com/watch?v=zDm9I4gTHRQ
+
+permalink: /blog/:year/:month/:day/:title/
+
+collections:
+  games:
+    output: true
+    permalink: /games/:name/
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, section: blog }
+  - scope: { path: "", type: games }
+    values: { layout: game, section: games }
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
