@@ -1,5 +1,5 @@
 title: Slimbus Studios
-description: Slimbus Studios is an independent game studio. Our first game, Station Inc (Working Title), is coming soon.
+description: Slimbus Studios is an independent game studio.
 url: "https://slimbusstudios.com"
 baseurl: ""
 lang: en
@@ -9,7 +9,6 @@ author: Slimbus Studios
 # Contact details
 email: canderson1192@gmail.com
 discord_url: https://discord.gg/zHDRCcp2CG
-youtube_url: https://www.youtube.com/watch?v=zDm9I4gTHRQ
 
 permalink: /blog/:year/:month/:day/:title/
 
