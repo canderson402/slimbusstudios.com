@@ -1,0 +1,16 @@
+{%- comment -%}
+  Steam and Discord, with each logo on its own as their brand rules ask.
+  Valve's logo means a game is available on Steam, so until steam_url is set in the
+  game's file this shows the plain word and "Coming Soon" instead.
+{%- endcomment -%}
+<div class="game-links">
+  <div class="game-link">
+    {% if include.game.steam_url and include.game.steam_url != "" %}<img class="game-link__steam" src="{{ '/assets/images/steam-logo.svg' | relative_url }}" alt="Steam">
+    <a class="game-button game-button--main" href="{{ include.game.steam_url }}">Add to wishlist</a>{% else %}<span class="game-link__name">Steam</span>
+    <span class="game-button game-button--off">Coming Soon</span>{% endif %}
+  </div>
+  {% if site.discord_url != "" %}<div class="game-link">
+    <img class="game-link__discord" src="{{ '/assets/images/discord-logo.svg' | relative_url }}" alt="Discord">
+    <a class="game-button game-button--main" href="{{ site.discord_url }}">Join the server</a>
+  </div>{% endif %}
+</div>

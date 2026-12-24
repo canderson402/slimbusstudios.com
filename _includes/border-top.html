@@ -1,0 +1,5 @@
+{%- comment -%} The way into a game's section: clean blocks, then the game's own border art. {%- endcomment -%}
+<div class="border border--top" aria-hidden="true">
+  {% include blocks.html height=97 class="border__blocks" %}
+  <img class="border__art" src="{{ include.game.border_top | relative_url }}" srcset="{{ include.game.border_top | replace: '.webp', '-2040.webp' | relative_url }} 2040w, {{ include.game.border_top | relative_url }} 4080w" sizes="max(100vw, 925px)" alt="">
+</div>

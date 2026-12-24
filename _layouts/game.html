@@ -1,0 +1,61 @@
+---
+layout: default
+own_header: true
+own_footer: true
+---
+{% include site-header.html no_strip=true edge=page.header_edge %}
+<div class="game game--{{ page.theme }} game-page">
+<main>
+  <img class="game-top__metal" src="{{ page.top_metal | relative_url }}" srcset="{{ page.top_metal | replace: '.webp', '-2040.webp' | relative_url }} 2040w, {{ page.top_metal | relative_url }} 4080w" sizes="max(100vw, 925px)" alt="">
+  <div class="game-top">
+    <div class="wrap game-top__row">
+      <div class="game-top__title">
+        <h1 class="game__title game__title--page">{% include game-title.html game=page %}</h1>
+        {% if page.status %}<p class="game__status">{{ page.status }}</p>{% endif %}
+      </div>
+      {% include game-links.html game=page %}
+    </div>
+  </div>
+  <div class="game__body">
+    <p class="wrap game__intro">{{ page.description | escape }}</p>
+    <dl class="wrap facts-row">
+      {% for fact in page.facts %}<div><dt>{{ fact.name }}</dt><dd>{{ fact.value }}</dd></div>
+      {% endfor %}
+    </dl>
+    {% if page.steps %}<section class="wrap">
+      <h2>How it plays</h2>
+      <div class="three">
+        {% for step in page.steps %}<div class="step">
+          {% include screenshot.html image=step.image alt=step.alt sizes="(max-width: 760px) 100vw, 400px" lazy=true %}
+          <h3>{{ step.title }}</h3>
+        </div>
+        {% endfor %}
+      </div>
+    </section>{% endif %}
+    <section class="wrap">
+      <h2>Screenshots</h2>
+      {% if page.screenshots_note %}<p class="shots-note">{{ page.screenshots_note }}</p>{% endif %}
+      <div class="shots">
+        {% for shot in page.screenshots %}<a href="{{ shot.image | relative_url }}">{% include screenshot.html image=shot.image alt=shot.alt sizes="(max-width: 1240px) 100vw, 1240px" lazy=true %}</a>
+        {% endfor %}
+      </div>
+    </section>
+    {% assign updates = site.posts | where: "project", page.short_title %}
+    {% if updates.size > 0 %}<section class="wrap">
+      <h2>Development updates</h2>
+      <ul class="post-list">
+        {% for post in updates limit: 5 %}{% include post-row.html post=post %}
+        {% endfor %}
+      </ul>
+    </section>{% endif %}
+    {{ content }}
+  </div>
+</main>
+<img class="game-end" src="{{ page.page_end | relative_url }}" srcset="{{ page.page_end | replace: '.webp', '-2040.webp' | relative_url }} 2040w, {{ page.page_end | relative_url }} 4080w" sizes="max(100vw, 925px)" alt="">
+<footer class="game-footer">
+  <div class="wrap">
+    <p>© {{ site.time | date: "%Y" }} {{ site.title }}</p>
+    <p>{% include steam-notice.html %}</p>
+  </div>
+</footer>
+</div>

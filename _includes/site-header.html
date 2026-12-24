@@ -1,0 +1,8 @@
+<header class="site-header{% if include.on_scroll %} site-header--on-scroll{% endif %}{% if include.edge %} site-header--edged{% endif %}"{% if include.on_scroll %} data-scroll-header{% endif %}>
+  <div class="site-header__row">
+    <a class="site-header__home" href="{{ '/' | relative_url }}" aria-label="Slimbus Studios home"><img src="{{ '/assets/images/cat-head.svg' | relative_url }}" alt="" width="48" height="48"></a>
+    <nav aria-label="{% if include.on_scroll %}Page{% else %}Main{% endif %}">{% include nav-links.html %}</nav>
+  </div>
+  {% unless include.no_strip %}{% include blocks.html height=18 class="site-header__strip" %}{% endunless %}
+  {% if include.edge %}<img class="site-header__edge" src="{{ include.edge | relative_url }}" srcset="{{ include.edge | replace: '.webp', '-2040.webp' | relative_url }} 2040w, {{ include.edge | relative_url }} 4080w" sizes="max(100vw, 925px)" alt="">{% endif %}
+</header>

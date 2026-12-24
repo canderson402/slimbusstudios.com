@@ -1,0 +1,6 @@
+{%- comment -%}
+  A game screenshot. Each one is saved twice: name.webp (3840 wide) and name-1920.webp.
+  The browser picks the size that suits the screen.
+{%- endcomment -%}
+{%- assign small = include.image | replace: ".webp", "-1920.webp" -%}
+<img{% if include.class %} class="{{ include.class }}"{% endif %} src="{{ small | relative_url }}" srcset="{{ small | relative_url }} 1920w, {{ include.image | relative_url }} 3840w" sizes="{{ include.sizes | default: '100vw' }}" alt="{{ include.alt | escape }}"{% if include.lazy %} loading="lazy"{% endif %}>

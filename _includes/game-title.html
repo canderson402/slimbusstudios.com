@@ -1,0 +1,1 @@
+{{ include.game.short_title | default: include.game.title | escape }}{% if include.game.title_note %} <small class="game__note">({{ include.game.title_note | escape }})</small>{% endif %}

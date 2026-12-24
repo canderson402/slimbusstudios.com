@@ -1,0 +1,11 @@
+{%- comment -%} The Slimbus color blocks. Pass height (how tall the row is drawn) and class. {%- endcomment -%}
+<svg class="{{ include.class }}" viewBox="0 0 1360 {{ include.height }}" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+{%- assign colors = "#D4604F,#4A918C,#DDA846,#DD8650,#5A7FB0,#B7648A,#D4604F,#4A918C,#DDA846" | split: "," -%}
+{%- assign widths = "158,110,200,128,180,118,206,136,150" | split: "," -%}
+{%- assign x = -8 -%}
+{%- for color in colors -%}
+{%- assign w = widths[forloop.index0] | plus: 0 -%}
+<rect x="{{ x }}" y="-2" width="{{ w | plus: 12 }}" height="{{ include.height | plus: 4 }}" fill="{{ color }}"/>
+{%- assign x = x | plus: w -%}
+{%- endfor -%}
+</svg>
