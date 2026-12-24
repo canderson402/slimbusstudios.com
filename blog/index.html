@@ -10,7 +10,7 @@ permalink: /blog/
   <div class="wrap blog">
     <div><h1>Blog</h1><p class="lead dim">{% if latest %}Development updates and studio news.{% else %}Coming soon.{% endif %}</p></div>
     {% if latest %}<article class="two two--center">
-      {% if latest.image %}<a href="{{ latest.url | relative_url }}" tabindex="-1" aria-hidden="true"><img class="wide" src="{{ latest.image | relative_url }}" alt=""></a>{% endif %}
+      {% if latest.image and latest.image.path == nil %}<a href="{{ latest.url | relative_url }}" tabindex="-1" aria-hidden="true"><img class="wide" src="{{ latest.image | relative_url }}" alt=""></a>{% endif %}
       <div class="stack stack--tight">
         <time class="dim" datetime="{{ latest.date | date_to_xmlschema }}">{{ latest.date | date: "%b %-d, %Y" }}</time>
         <h2><a href="{{ latest.url | relative_url }}">{{ latest.title | escape }}</a></h2>

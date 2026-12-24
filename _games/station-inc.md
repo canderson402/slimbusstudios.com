@@ -6,8 +6,9 @@ theme: station
 steam_url: "" # paste the Steam store page link here
 status: Coming soon
 description: Space station restoration incremental game. Repair the station and fight off a mysterious infection.
-image: /assets/images/station-goo-room.webp # home page
-image_alt: A dark room with glowing blue goo spreading across the floor toward a green door
+image: { path: /assets/images/share-station-inc.jpg, width: 1200, height: 630, alt: "Station Inc (Working Title), coming soon" } # shown when the page is shared
+home_image: /assets/images/station-goo-room.webp # home page
+home_image_alt: A dark room with glowing blue goo spreading across the floor toward a green door
 header_edge: /assets/images/station-goo-edge.webp
 top_metal: /assets/images/station-panel.webp
 border_top: /assets/images/station-banner-top.webp # home page

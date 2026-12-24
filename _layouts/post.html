@@ -6,7 +6,7 @@ layout: default
     <a class="text-link" href="{{ '/blog/' | relative_url }}">All posts</a>
     <h1>{{ page.title | escape }}</h1>
     <p class="post__meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time>, by {{ page.author | default: site.author }}.{% if page.project %} Filed under {{ page.project }}.{% endif %}</p>
-    {% if page.image %}<figure><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}">{% if page.image_caption %}<figcaption>{{ page.image_caption | escape }}</figcaption>{% endif %}</figure>{% endif %}
+    {% if page.image and page.image.path == nil %}<figure><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}">{% if page.image_caption %}<figcaption>{{ page.image_caption | escape }}</figcaption>{% endif %}</figure>{% endif %}
     {{ content }}
     {% if page.previous or page.next %}
     <nav class="post__more" aria-label="More posts">

@@ -1,10 +1,10 @@
 title: Slimbus Studios
-description: Slimbus Studios is an independent game studio founded by Cody. Our first game, Station Inc (Working Title), is coming soon.
+description: Slimbus Studios is an independent game studio. Our first game, Station Inc (Working Title), is coming soon.
 url: "https://slimbusstudios.com"
 baseurl: ""
 lang: en
 timezone: America/Chicago
-author: Cody
+author: Slimbus Studios
 
 # Contact details
 email: canderson1192@gmail.com
@@ -19,6 +19,10 @@ collections:
     permalink: /games/:name/
 
 defaults:
+  # Picture shown when a page is shared. A page can set its own image.
+  - scope: { path: "" }
+    values:
+      image: { path: /assets/images/share-slimbus.png, width: 1200, height: 630, alt: The Slimbus Studios logo with colorful stars }
   - scope: { path: "", type: posts }
     values: { layout: post, section: blog }
   - scope: { path: "", type: games }
