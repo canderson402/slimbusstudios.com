@@ -69,10 +69,10 @@ document.addEventListener('click', (e) => {
     return;
   }
 
-  // Links with data-event are counted, with where on the site they were clicked.
-  const link = e.target.closest('[data-event]');
-  if (link && started) {
-    const { event, place, item } = link.dataset;
+  // Anything with data-event is counted, with where on the site it was clicked.
+  const target = e.target.closest('[data-event]');
+  if (target && started) {
+    const { event, place, item } = target.dataset;
     gtag('event', event, { send_to: measurement, place, ...(item && { item }) });
   }
 });

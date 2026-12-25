@@ -8,7 +8,7 @@
   <div class="game-link">
     {% if include.game.steam_url and include.game.steam_url != "" %}<img class="game-link__steam" src="{{ '/assets/images/steam-logo.svg' | relative_url }}" alt="Steam">
     <a class="game-button game-button--main" href="{{ include.game.steam_url }}?utm_source=slimbusstudios&amp;utm_medium=website&amp;utm_campaign={{ place }}" data-event="wishlist_click" data-place="{{ place }}">Add to wishlist</a>{% else %}<span class="game-link__name">Steam</span>
-    <span class="game-button game-button--off">Coming Soon</span>{% endif %}
+    <span class="game-button game-button--off" data-event="steam_soon_click" data-place="{{ place }}">Coming Soon</span>{% endif %}
   </div>
   {% if site.discord_url != "" %}<div class="game-link">
     <img class="game-link__discord" src="{{ '/assets/images/discord-logo.svg' | relative_url }}" alt="Discord">
