@@ -6,7 +6,7 @@ genre: First-person incremental
 title_note: Working Title
 theme: station
 steam_url: "" # paste the Steam store page link here
-status: Coming soon
+status: In Early Development
 description: Space station restoration incremental game. Repair the station and fight off an alien infection.
 home_image: /assets/images/station-goo-room.webp # home page
 home_image_alt: A dark room with glowing blue goo spreading across the floor toward a green door
@@ -16,7 +16,7 @@ border_top: /assets/images/station-banner-top.webp # home page
 border_bottom: /assets/images/station-banner-bottom.webp # home page
 page_end: /assets/images/station-banner-bottom.webp
 facts:
-  - { name: Status, value: In development }
+  - { name: Status, value: In Early Development }
   - { name: Genre, value: First-person incremental }
   - { name: Platforms, value: Steam and Epic }
   - { name: Release date, value: Coming soon }
