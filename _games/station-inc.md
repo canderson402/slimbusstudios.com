@@ -5,6 +5,9 @@ page_title: Station Inc | Space Station Incremental Game
 genre: First-person incremental
 title_note: Working Title
 theme: station
+# Hidden from search engines until the name is final. Then remove the next two lines.
+noindex: true
+sitemap: false
 steam_url: "" # paste the Steam store page link here
 status: In Early Development
 description: Space station restoration incremental game. Repair the station and fight off an alien infection.
