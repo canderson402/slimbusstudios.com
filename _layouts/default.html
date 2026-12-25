@@ -4,10 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.page_title %}{{ page.page_title | escape }}{% else %}{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title }}{% endif %}</title>
-  {% capture seo %}{% seo title=false %}{% endcapture %}{% if page.section == "home" or page.layout == "game" %}{{ seo | split: '<script type="application/ld+json">' | first }}<!-- End Jekyll SEO tag -->
-  {% include structured-data.html %}{% else %}{{ seo }}{% endif %}
-  {% if site.posts.size > 0 %}{% feed_meta %}{% endif %}
-  <link rel="icon" href="{{ '/assets/images/tab-icon-96.png' | relative_url }}" type="image/png" sizes="96x96">
+  {% include seo.html %}
+  {% if page.section == "home" or page.layout == "game" %}{% include structured-data.html %}
+  {% endif %}<link rel="icon" href="{{ '/assets/images/tab-icon-96.png' | relative_url }}" type="image/png" sizes="96x96">
   <link rel="icon" href="{{ '/assets/images/tab-icon.svg' | relative_url }}" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="{{ '/assets/images/icon-180.png' | relative_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">

@@ -4,6 +4,6 @@
 {% if page.layout == "game" -%}
 {"@context": "https://schema.org", "@type": "VideoGame", "name": {{ page.short_title | jsonify }}, "url": "{{ page.url | absolute_url }}", "description": {{ page.description | jsonify }}, "genre": {{ page.genre | jsonify }}, "gamePlatform": "PC", "creativeWorkStatus": {{ page.status | jsonify }}, "image": "{{ page.home_image | absolute_url }}", "author": {{ studio }}}
 {%- else -%}
-{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": {{ site.title | jsonify }}, "alternateName": ["Slimbus", "slimbusstudios.com"], "url": "{{ site.url }}/", "publisher": {"@id": "{{ site.url }}/#studio"}}, {{ studio }}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": {{ site.title | jsonify }}, "url": "{{ site.url }}/", "publisher": {"@id": "{{ site.url }}/#studio"}}, {{ studio }}]}
 {%- endif %}
 </script>

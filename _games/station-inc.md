@@ -1,7 +1,7 @@
 ---
 title: Station Inc (Working Title)
 short_title: Station Inc
-page_title: "Station Inc (Working Title): Space station incremental game | Slimbus Studios"
+page_title: Station Inc | Space Station Incremental Game
 genre: First-person incremental
 title_note: Working Title
 theme: station
@@ -19,7 +19,6 @@ facts:
   - { name: Status, value: In Early Development }
   - { name: Genre, value: First-person incremental }
   - { name: Platforms, value: Steam and Epic }
-  - { name: Release date, value: Coming soon }
 screenshots_note: All graphics are early work in progress.
 screenshots:
   - { image: /assets/images/station-hold.webp, alt: The storage hold and its workstation at night }

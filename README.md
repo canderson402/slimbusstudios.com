@@ -17,9 +17,10 @@ Then open http://localhost:4000.
 | --- | --- |
 | Station Inc | `_games/station-inc.md` |
 | Home page | `index.html` |
-| Email, Discord and intro video links | `_config.yml` |
+| Email and Discord links | `_config.yml` |
 | Colors and layout | `assets/css/style.css` |
 | Images | `assets/images` |
+| Search and share details | `_includes/seo.html`, `_includes/structured-data.html` |
 | Analytics and the cookie choice | `assets/js/analytics.js` |
 | Privacy page | `privacy.md` |
 

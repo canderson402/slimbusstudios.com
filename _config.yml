@@ -4,7 +4,7 @@ url: "https://slimbusstudios.com"
 baseurl: ""
 lang: en
 timezone: America/Chicago
-author: { name: Slimbus Studios, type: Organization }
+author: Slimbus Studios
 
 # Contact details
 email: canderson1192@gmail.com
@@ -32,8 +32,6 @@ defaults:
     values: { layout: game, section: games }
 
 plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
   - jekyll-sitemap
 
 exclude: [README.md, Gemfile, Gemfile.lock, vendor]
