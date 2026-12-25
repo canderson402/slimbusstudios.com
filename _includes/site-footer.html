@@ -2,6 +2,7 @@
   <div class="wrap site-footer__row">
     <img src="{{ '/assets/images/logo-small.svg' | relative_url }}" alt="Slimbus" height="34">
     <span>© {{ site.time | date: "%Y" }} {{ site.title }}</span>
+    <span>{% include privacy-links.html %}</span>
   </div>
   {% if page.section == "home" %}<p class="wrap site-footer__notice">{% include steam-notice.html %}</p>{% endif %}
 </footer>

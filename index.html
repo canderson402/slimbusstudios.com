@@ -51,8 +51,8 @@ section: home
     <div id="contact" class="stack">
       <h2>Contact</h2>
       <dl class="contact">
-        <div><dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
-        <div><dt>Discord</dt><dd>{% if site.discord_url != '' %}<a href="{{ site.discord_url }}">Slimbus Studios server</a>{% else %}Link coming soon{% endif %}</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:{{ site.email }}" data-event="email_click" data-place="contact">{{ site.email }}</a></dd></div>
+        <div><dt>Discord</dt><dd>{% if site.discord_url != '' %}<a href="{{ site.discord_url }}" data-event="discord_click" data-place="contact">Slimbus Studios server</a>{% else %}Link coming soon{% endif %}</dd></div>
       </dl>
     </div>
   </div>

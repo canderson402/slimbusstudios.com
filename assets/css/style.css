@@ -232,3 +232,14 @@ a:focus-visible { outline: 3px solid #5a7fb0; outline-offset: 3px; }
 .site-footer__row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px; }
 .site-footer img { width: auto; height: 34px; }
 .site-footer__notice { margin-top: 18px; font-size: 14px; color: var(--dim); }
+
+/* Privacy links and cookie choice */
+.footer-button { margin-left: 14px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
+.cookie-banner { position: fixed; z-index: 20; inset: auto 16px 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 28px; max-width: 760px; margin-inline: auto; padding: 18px 22px; border: 1px solid var(--line); background: var(--night); color: var(--ink); font: 400 16px/1.5 var(--sans); }
+.cookie-banner[hidden] { display: none; }
+.cookie-banner p { flex: 1 1 320px; margin: 0; }
+.cookie-banner a { color: inherit; }
+.cookie-banner__buttons { display: flex; gap: 10px; }
+.cookie-banner button { min-height: 44px; padding: 8px 18px; border: 1px solid var(--cream); background: none; color: var(--cream); font: 600 16px/1.3 var(--sans); cursor: pointer; }
+.cookie-banner button:hover { background: var(--cream); color: var(--night); }
+.cookie-banner button:focus-visible, .footer-button:focus-visible { outline: 3px solid #5a7fb0; outline-offset: 3px; }

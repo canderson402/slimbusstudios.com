@@ -36,7 +36,7 @@ own_footer: true
       <h2>Screenshots</h2>
       {% if page.screenshots_note %}<p class="shots-note">{{ page.screenshots_note }}</p>{% endif %}
       <div class="shots">
-        {% for shot in page.screenshots %}<a href="{{ shot.image | relative_url }}">{% include screenshot.html image=shot.image alt=shot.alt sizes="(max-width: 1240px) 100vw, 1240px" lazy=true %}</a>
+        {% for shot in page.screenshots %}<a href="{{ shot.image | relative_url }}" data-event="screenshot_open" data-place="game" data-item="{{ shot.image | split: '/' | last | remove: '.webp' }}">{% include screenshot.html image=shot.image alt=shot.alt sizes="(max-width: 1240px) 100vw, 1240px" lazy=true %}</a>
         {% endfor %}
       </div>
     </section>
@@ -55,6 +55,7 @@ own_footer: true
 <footer class="game-footer">
   <div class="wrap">
     <p>© {{ site.time | date: "%Y" }} {{ site.title }}</p>
+    <p>{% include privacy-links.html %}</p>
     <p>{% include steam-notice.html %}</p>
   </div>
 </footer>

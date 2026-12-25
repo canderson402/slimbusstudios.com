@@ -3,14 +3,15 @@
   Valve's logo means a game is available on Steam, so until steam_url is set in the
   game's file this shows the plain word and "Coming Soon" instead.
 {%- endcomment -%}
+{%- if page.section == "home" %}{% assign place = "home" %}{% else %}{% assign place = "game" %}{% endif -%}
 <div class="game-links">
   <div class="game-link">
     {% if include.game.steam_url and include.game.steam_url != "" %}<img class="game-link__steam" src="{{ '/assets/images/steam-logo.svg' | relative_url }}" alt="Steam">
-    <a class="game-button game-button--main" href="{{ include.game.steam_url }}">Add to wishlist</a>{% else %}<span class="game-link__name">Steam</span>
+    <a class="game-button game-button--main" href="{{ include.game.steam_url }}?utm_source=slimbusstudios&amp;utm_medium=website&amp;utm_campaign={{ place }}" data-event="wishlist_click" data-place="{{ place }}">Add to wishlist</a>{% else %}<span class="game-link__name">Steam</span>
     <span class="game-button game-button--off">Coming Soon</span>{% endif %}
   </div>
   {% if site.discord_url != "" %}<div class="game-link">
     <img class="game-link__discord" src="{{ '/assets/images/discord-logo.svg' | relative_url }}" alt="Discord">
-    <a class="game-button game-button--main" href="{{ site.discord_url }}">Join the server</a>
+    <a class="game-button game-button--main" href="{{ site.discord_url }}" data-event="discord_click" data-place="{{ place }}">Join the server</a>
   </div>{% endif %}
 </div>

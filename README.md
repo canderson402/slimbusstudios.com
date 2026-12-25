@@ -20,6 +20,8 @@ Then open http://localhost:4000.
 | Email, Discord and intro video links | `_config.yml` |
 | Colors and layout | `assets/css/style.css` |
 | Images | `assets/images` |
+| Analytics and the cookie choice | `assets/js/analytics.js` |
+| Privacy page | `privacy.md` |
 
 Each game screenshot is saved twice: `name.webp` at 3840 x 2160 and `name-1920.webp` at 1920 x 1080.
 
