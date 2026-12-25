@@ -3,10 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title }}</title>
-  {% seo title=false %}
+  <title>{% if page.page_title %}{{ page.page_title | escape }}{% else %}{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title }}{% endif %}</title>
+  {% capture seo %}{% seo title=false %}{% endcapture %}{% if page.section == "home" or page.layout == "game" %}{{ seo | split: '<script type="application/ld+json">' | first }}<!-- End Jekyll SEO tag -->
+  {% include structured-data.html %}{% else %}{{ seo }}{% endif %}
   {% feed_meta %}
-  <link rel="icon" href="{{ '/assets/images/tab-icon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="icon" href="{{ '/assets/images/tab-icon-96.png' | relative_url }}" type="image/png" sizes="96x96">
+  <link rel="icon" href="{{ '/assets/images/tab-icon.svg' | relative_url }}" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="{{ '/assets/images/icon-180.png' | relative_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap">

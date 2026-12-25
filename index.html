@@ -2,6 +2,7 @@
 layout: default
 own_header: true
 section: home
+page_title: Slimbus Studios | Independent game studio
 ---
 {% include site-header.html on_scroll=true %}
 <div class="hero">
@@ -12,6 +13,7 @@ section: home
       <h1><img src="{{ '/assets/images/logo.svg' | relative_url }}" alt="Slimbus Studios" width="752" height="404"></h1>
       {% include stars-logo.html %}
     </div>
+    {% assign newest = site.games | last %}<a class="hero__game" href="{{ newest.url | relative_url }}" data-event="game_click" data-place="top">See {{ newest.short_title }}</a>
   </section>
 </div>
 <main>

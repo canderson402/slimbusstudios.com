@@ -4,7 +4,7 @@ url: "https://slimbusstudios.com"
 baseurl: ""
 lang: en
 timezone: America/Chicago
-author: Slimbus Studios
+author: { name: Slimbus Studios, type: Organization }
 
 # Contact details
 email: canderson1192@gmail.com

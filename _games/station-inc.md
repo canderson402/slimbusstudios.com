@@ -1,6 +1,8 @@
 ---
 title: Station Inc (Working Title)
 short_title: Station Inc
+page_title: "Station Inc (Working Title): Space station incremental game | Slimbus Studios"
+genre: First-person incremental
 title_note: Working Title
 theme: station
 steam_url: "" # paste the Steam store page link here
