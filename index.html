@@ -27,7 +27,7 @@ section: home
       <p>{{ game.description | escape }}</p>
       <div class="teaser__links">
         {% include game-links.html game=game %}
-        <a class="teaser__more" href="{{ game.url | relative_url }}">See more of the game</a>
+        <a class="teaser__more" href="{{ game.url | relative_url }}" aria-label="See more of {{ game.short_title }}">See more</a>
       </div>
     </div>
   </div>

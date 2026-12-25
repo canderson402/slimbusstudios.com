@@ -168,8 +168,8 @@ a:focus-visible { outline: 3px solid #5a7fb0; outline-offset: 3px; }
 @media (min-width: 761px) {
   .teaser .game__note { display: inline-block; margin: 0 0 0 10px; }
   .teaser .game-link { gap: 6px; padding: 10px 14px 14px; }
-  /* level with the buttons inside the Steam and Discord boxes */
-  .teaser__more { align-self: flex-end; margin-bottom: 15px; }
+  /* level with the bottom of the Steam and Discord boxes */
+  .teaser__more { align-self: flex-end; }
 }
 .teaser .game__title { font-size: clamp(36px, 4.4vw, 62px); line-height: 1; }
 .teaser .game__title a { text-decoration: none; }
