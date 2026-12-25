@@ -18,10 +18,6 @@ own_footer: true
   </div>
   <div class="game__body">
     <p class="wrap game__intro">{{ page.description | escape }}</p>
-    <dl class="wrap facts-row">
-      {% for fact in page.facts %}<div><dt>{{ fact.name }}</dt><dd>{{ fact.value }}</dd></div>
-      {% endfor %}
-    </dl>
     {% if page.steps %}<section class="wrap">
       <h2>How it plays</h2>
       <div class="three">

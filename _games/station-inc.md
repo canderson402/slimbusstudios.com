@@ -18,10 +18,6 @@ top_metal: /assets/images/station-panel.webp
 border_top: /assets/images/station-banner-top.webp # home page
 border_bottom: /assets/images/station-banner-bottom.webp # home page
 page_end: /assets/images/station-banner-bottom.webp
-facts:
-  - { name: Status, value: In Early Development }
-  - { name: Genre, value: First-person incremental }
-  - { name: Platforms, value: Steam and Epic }
 screenshots_note: All graphics are early work in progress.
 screenshots:
   - { image: /assets/images/station-hold.webp, alt: The storage hold and its workstation at night }
