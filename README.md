@@ -25,6 +25,8 @@ Then open http://localhost:4000.
 
 Each game screenshot is saved twice: `name.webp` at 3840 x 2160 and `name-1920.webp` at 1920 x 1080.
 
+The blog is hidden for now. To bring it back, remove `published: false` from `blog/index.html` and add a post. The menu link and the home page section return with the first post.
+
 To add a blog post, create a file in `_posts` named `2027-01-15-title.md` with a `title` and `description` at the top.
 
 Pushing to `main` publishes the site through GitHub Pages.
