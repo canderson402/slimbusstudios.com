@@ -1,4 +1,10 @@
-{%- assign links = "About:/#about:about,Games:/#games:games,Blog:/blog/:blog,Contact:/#contact:contact" | split: "," -%}
+{%- comment -%} One game links straight to its page. With two or more, the link becomes "Games". {%- endcomment -%}
+{%- if site.games.size == 1 -%}
+{%- assign games_link = site.games.first.short_title | append: ":" | append: site.games.first.url -%}
+{%- else -%}
+{%- assign games_link = "Games:/#games" -%}
+{%- endif -%}
+{%- assign links = games_link | append: ":games,Blog:/blog/:blog,Contact:/#contact:contact" | split: "," -%}
 {%- for item in links -%}
 {%- assign link = item | split: ":" -%}
 {%- if link[2] == "blog" and site.posts.size == 0 %}{% continue %}{% endif -%}
