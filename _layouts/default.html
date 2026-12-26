@@ -19,7 +19,6 @@
 {{ content }}
 {% unless layout.own_footer %}<div class="stroll" data-stroll="{{ '/assets/images/cat-walk.png' | relative_url }}">{% include blocks.html height=18 class="break" %}</div>
 {% include site-footer.html %}{% endunless %}
-{% if page.own_header %}<script src="{{ '/assets/js/scroll-header.js' | relative_url }}" defer></script>{% endif %}
 {% unless layout.own_footer %}<script src="{{ '/assets/js/stroll.js' | relative_url }}?v={{ site.time | date: '%s' }}" type="module"></script>
 {% endunless %}{% if jekyll.environment == "production" %}{% include cookie-banner.html %}
 <script src="{{ '/assets/js/analytics.js' | relative_url }}?v={{ site.time | date: '%s' }}" data-container="{{ site.tag_manager_id }}" data-measurement="{{ site.analytics_id }}"></script>{% endif %}
