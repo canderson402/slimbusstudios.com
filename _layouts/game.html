@@ -32,7 +32,7 @@ own_footer: true
       <h2>Screenshots</h2>
       {% if page.screenshots_note %}<p class="shots-note">{{ page.screenshots_note }}</p>{% endif %}
       <div class="shots">
-        {% for shot in page.screenshots %}<a href="{{ shot.image | relative_url }}" data-event="screenshot_open" data-place="game" data-item="{{ shot.image | split: '/' | last | remove: '.webp' }}">{% include screenshot.html image=shot.image alt=shot.alt sizes="(max-width: 1240px) 100vw, 1240px" lazy=true %}</a>
+        {% for shot in page.screenshots %}{% include screenshot.html image=shot.image alt=shot.alt sizes="(max-width: 1240px) 100vw, 1240px" lazy=true %}
         {% endfor %}
       </div>
     </section>
