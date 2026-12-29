@@ -15,7 +15,8 @@ Then open http://localhost:4000.
 
 | To change | Edit |
 | --- | --- |
-| Station Inc | `_games/station-inc.md` |
+| Hullblight | `_games/hullblight.md` |
+| Redirect from the game's old address | `old-game-address.html` |
 | Home page | `index.html` |
 | Email and Discord links | `_config.yml` |
 | Colors and layout | `assets/css/style.css` |
