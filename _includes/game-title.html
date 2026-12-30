@@ -1,1 +1,3 @@
-{{ include.game.short_title | default: include.game.title | escape }}
+{%- comment -%} A game's logo, or its name in plain type when it has no logo yet. {%- endcomment -%}
+{%- assign name = include.game.short_title | default: include.game.title | escape -%}
+{%- if include.logo -%}<img class="game__logo" src="{{ include.logo.image | relative_url }}" alt="{{ name }}" width="{{ include.logo.width }}" height="{{ include.logo.height }}">{%- else -%}{{ name }}{%- endif -%}

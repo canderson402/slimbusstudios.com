@@ -10,7 +10,7 @@ own_footer: true
   <div class="game-top">
     <div class="wrap game-top__row">
       <div class="game-top__title">
-        <h1 class="game__title game__title--page">{% include game-title.html game=page %}</h1>
+        <h1 class="game__title game__title--page">{% include game-title.html game=page logo=page.logo_stacked %}</h1>
         {% if page.status %}<p class="game__status">{{ page.status }}</p>{% endif %}
       </div>
       {% include game-links.html game=page %}

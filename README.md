@@ -16,6 +16,7 @@ Then open http://localhost:4000.
 | To change | Edit |
 | --- | --- |
 | Hullblight | `_games/hullblight.md` |
+| Hullblight's logos | `logo` and `logo_stacked` in `_games/hullblight.md` |
 | Redirect from the game's old address | `old-game-address.html` |
 | Home page | `index.html` |
 | Email, Discord and social links | `_config.yml` |

@@ -2,6 +2,8 @@
 title: Hullblight
 short_title: Hullblight
 page_title: Hullblight | Space Station Incremental Game
+logo: { image: /assets/images/hullblight-logo.webp, width: 1300, height: 164 } # home page
+logo_stacked: { image: /assets/images/hullblight-logo-stacked.webp, width: 960, height: 501 } # game page
 genre: First-person incremental
 theme: station
 steam_url: "" # paste the Steam store page link here

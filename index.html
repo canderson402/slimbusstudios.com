@@ -26,7 +26,7 @@ page_title: Slimbus Studios | Indie Game Studio
   {% include screenshot.html image=game.home_image alt=game.home_image_alt class="teaser__scene" sizes="(max-width: 760px) 100vw, 68vw" %}
   <div class="teaser__text">
     <div class="wrap">
-      <h2 class="game__title"><a href="{{ game.url | relative_url }}">{% include game-title.html game=game %}</a></h2>
+      <h2 class="game__title"><a href="{{ game.url | relative_url }}">{% include game-title.html game=game logo=game.logo %}</a></h2>
       {% if game.status %}<p class="game__status">{{ game.status }}</p>{% endif %}
       <p>{{ game.description | escape }}</p>
       <div class="teaser__links">
