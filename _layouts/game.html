@@ -7,17 +7,19 @@ own_footer: true
 <div class="game game--{{ page.theme }} game-page">
 <main>
   <img class="game-top__metal" src="{{ page.top_metal | relative_url }}" srcset="{{ page.top_metal | replace: '.webp', '-2040.webp' | relative_url }} 2040w, {{ page.top_metal | relative_url }} 4080w" sizes="max(100vw, 925px)" alt="">
-  <div class="game-top">
+  <div class="game-top{% if page.header_scene %} game-top--scene{% endif %}">
+    {% if page.header_scene %}{% include screenshot.html image=page.header_scene class="game-top__scene" sizes="(max-width: 760px) 100vw, 70vw" %}{% endif %}
     <div class="wrap game-top__row">
       <div class="game-top__title">
         <h1 class="game__title game__title--page">{% include game-title.html game=page logo=page.logo_stacked %}</h1>
         {% if page.status %}<p class="game__status">{{ page.status }}</p>{% endif %}
+        {% if page.header_scene %}<p class="game-top__intro">{{ page.description | escape }}</p>{% endif %}
       </div>
       {% include game-links.html game=page %}
     </div>
   </div>
   <div class="game__body">
-    <p class="wrap game__intro">{{ page.description | escape }}</p>
+    {% unless page.header_scene %}<p class="wrap game__intro">{{ page.description | escape }}</p>{% endunless %}
     {% if page.steps %}<section class="wrap">
       <h2>How it plays</h2>
       <div class="three">

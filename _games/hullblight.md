@@ -11,6 +11,7 @@ status: In Early Development
 description: Space station restoration incremental game. Repair the station and fight off an alien infection.
 home_image: /assets/images/station-goo-room.webp # home page
 home_image_alt: A dark room with glowing blue goo spreading across the floor toward a green door
+header_scene: /assets/images/station-hallway.webp # behind the logo on the game page
 header_edge: /assets/images/station-goo-edge.webp
 top_metal: /assets/images/station-panel.webp
 border_top: /assets/images/station-banner-top.webp # home page
