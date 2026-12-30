@@ -18,7 +18,8 @@ Then open http://localhost:4000.
 | Hullblight | `_games/hullblight.md` |
 | Redirect from the game's old address | `old-game-address.html` |
 | Home page | `index.html` |
-| Email and Discord links | `_config.yml` |
+| Email, Discord and social links | `_config.yml` |
+| Follow list | `_includes/follow.html`, `assets/js/follow.js` |
 | Colors and layout | `assets/css/style.css` |
 | Images | `assets/images` |
 | Footer cat | `assets/js/stroll.js` |

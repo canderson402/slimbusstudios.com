@@ -65,6 +65,21 @@ a:focus-visible { outline: 3px solid #5a7fb0; outline-offset: 3px; }
 .hero__game { position: relative; padding: 12px 26px; background: #000; color: var(--cream-light); font-size: 18px; font-weight: 600; text-decoration: none; }
 .hero__game:hover { background: #2b2430; }
 @media (max-width: 760px) { .hero__game { display: none; } }
+.hero__buttons { position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.hero__follow { padding: 10px 26px; border: 2px solid #000; background: var(--cream); color: #000; font: 600 18px/1.55 var(--sans); cursor: pointer; }
+.hero__follow:hover { background: var(--cream-light); }
+.hero__follow:focus-visible, .follow__close:focus-visible { outline: 3px solid #5a7fb0; outline-offset: 3px; }
+
+/* The list behind the Follow button */
+.follow { width: min(360px, 100vw - 32px); max-height: calc(100dvh - 32px); padding: 0; border: 2px solid #000; background: var(--cream-light); color: #000; }
+.follow::backdrop { background: rgb(21 16 28 / 0.6); }
+.follow__top { display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; padding: 8px 10px 8px 24px; border-bottom: 2px solid #000; background: var(--cream-light); }
+.follow h2 { font-size: 24px; }
+.follow__close { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
+.follow ul { list-style: none; margin: 0; padding: 8px 0; }
+.follow li a { display: flex; align-items: center; gap: 16px; min-height: 50px; padding-inline: 24px; font-weight: 600; text-decoration: none; }
+.follow li a:hover { background: var(--cream); }
+.follow li a:focus-visible { outline-offset: -3px; }
 
 /* Borders into and out of a game's section on the home page.
    --u is one pixel of the art, so the art keeps its scale next to the page width. */

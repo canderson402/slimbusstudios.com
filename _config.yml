@@ -10,6 +10,15 @@ author: Slimbus Studios
 email: contact@slimbusstudios.com
 discord_url: https://discord.gg/zHDRCcp2CG
 
+# The Follow list on the home page. Discord is added at the end.
+social_links:
+  - { name: YouTube, url: "https://www.youtube.com/@slimbusstudios", icon: /assets/images/social/youtube.svg }
+  - { name: Instagram, url: "https://www.instagram.com/slimbusstudios/", icon: /assets/images/social/instagram.svg }
+  - { name: TikTok, url: "https://www.tiktok.com/@slimbus.studios", icon: /assets/images/social/tiktok.svg }
+  - { name: X, url: "https://x.com/slimbusstudios", icon: /assets/images/social/x.svg }
+  - { name: Bluesky, url: "https://bsky.app/profile/slimbusstudios.bsky.social", icon: /assets/images/social/bluesky.svg }
+  - { name: Reddit, url: "https://www.reddit.com/user/SlimbusStudios/", icon: /assets/images/social/reddit.svg }
+
 # Google Analytics. Only the published site loads it.
 tag_manager_id: GTM-5QLJNJZL
 analytics_id: G-9WJT09RV68

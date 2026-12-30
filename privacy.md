@@ -4,7 +4,7 @@ title: Privacy
 description: What slimbusstudios.com collects, why, and how to turn it off.
 permalink: /privacy/
 ---
-Last updated December 25, 2026.
+Last updated December 29, 2026.
 
 We use Google Analytics to see how many people visit this site and what they find useful. We do not ask for your name, sell your information or show ads.
 
@@ -25,7 +25,7 @@ You can change your answer at any time with "Cookie choices" at the bottom of ev
 ## Other services
 
 - GitHub hosts this site, and Google Fonts supplies its lettering. Both receive your IP address when a page loads.
-- Steam and Discord have their own privacy policies, which apply once you follow a link to them.
+- Steam, Discord and the social sites we link to have their own privacy policies, which apply once you follow a link to them.
 
 ## Contact
 

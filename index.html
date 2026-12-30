@@ -11,9 +11,13 @@ page_title: Slimbus Studios | Indie Game Studio
       <h1><picture><source media="(prefers-reduced-motion: reduce)" srcset="{{ '/assets/images/logo.svg' | relative_url }}"><img src="{{ '/assets/images/logo-blink.svg' | relative_url }}" alt="Slimbus Studios" width="752" height="404"></picture></h1>
       {% include stars-logo.html %}
     </div>
-    {% assign newest = site.games | last %}<a class="hero__game" href="{{ newest.url | relative_url }}" data-event="game_click" data-place="top">See {{ newest.short_title }}</a>
+    {% assign newest = site.games | last %}<div class="hero__buttons">
+      <a class="hero__game" href="{{ newest.url | relative_url }}" data-event="game_click" data-place="top">See {{ newest.short_title }}</a>
+      <button class="hero__follow" type="button" popovertarget="follow" data-event="follow_open" data-place="top">Follow</button>
+    </div>
   </section>
 </div>
+{% include follow.html %}
 <main>
 <div id="games">
 {% for game in site.games %}
