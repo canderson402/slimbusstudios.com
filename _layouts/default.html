@@ -3,6 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // Reopening or reloading a page starts at the top, not where the reader left off.
+    history.scrollRestoration = 'manual';
+    if (location.hash && performance.getEntriesByType('navigation')[0]?.type !== 'navigate') {
+      history.replaceState(history.state, '', location.pathname + location.search);
+    }
+  </script>
   <title>{% if page.page_title %}{{ page.page_title | escape }}{% else %}{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title }}{% endif %}</title>
   {% include seo.html %}
   {% if page.section == "home" or page.layout == "game" %}{% include structured-data.html %}
