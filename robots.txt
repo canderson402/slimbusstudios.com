@@ -1,0 +1,15 @@
+---
+layout: null
+sitemap: false
+---
+# Keeps page decoration out of image search. Logos, screenshots and the tab icon stay open.
+User-agent: Googlebot-Image
+Disallow: /assets/images/station-banner-
+Disallow: /assets/images/station-goo-edge
+Disallow: /assets/images/station-panel
+Disallow: /assets/images/cat-walk.png
+Disallow: /assets/images/discord-logo.svg
+Disallow: /assets/images/steam-logo.svg
+Disallow: /assets/images/social/
+
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

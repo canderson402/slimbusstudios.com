@@ -26,6 +26,8 @@ Then open http://localhost:4000.
 | Images | `assets/images` |
 | Footer cat | `assets/js/stroll.js` |
 | Search and share details | `_includes/seo.html`, `_includes/structured-data.html` |
+| Square picture for Google results | `assets/images/square-slimbus.png` |
+| Images hidden from Google Images | `robots.txt` |
 | Analytics and the cookie choice | `assets/js/analytics.js` |
 | Privacy page | `privacy.md` |
 

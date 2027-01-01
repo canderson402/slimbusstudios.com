@@ -4,6 +4,6 @@
 {% if page.layout == "game" -%}
 {"@context": "https://schema.org", "@type": "VideoGame", "name": {{ page.short_title | jsonify }}, "url": "{{ page.url | absolute_url }}", "description": {{ page.description | jsonify }}, "genre": {{ page.genre | jsonify }}, "gamePlatform": "PC", "creativeWorkStatus": {{ page.status | jsonify }}, "image": "{{ page.home_image | absolute_url }}", "author": {{ studio }}}
 {%- else -%}
-{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": {{ site.title | jsonify }}, "url": "{{ site.url }}/", "publisher": {"@id": "{{ site.url }}/#studio"}}, {{ studio }}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": {{ site.title | jsonify }}, "url": "{{ site.url }}/", "publisher": {"@id": "{{ site.url }}/#studio"}}, {"@type": "WebPage", "@id": "{{ site.url }}/#page", "name": {{ page.page_title | jsonify }}, "url": "{{ site.url }}/", "about": {"@id": "{{ site.url }}/#studio"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "{{ '/assets/images/square-slimbus.png' | absolute_url }}", "width": 1200, "height": 1200}}, {{ studio }}]}
 {%- endif %}
 </script>
